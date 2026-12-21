@@ -29,8 +29,11 @@ A sleek, live GitHub developer dashboard designed to give you instant insights i
    ```
 4. Open your web browser and navigate to: `http://127.0.0.1:5555`
 
-## Contributing
-Contributions are welcome! If you find a bug or have an idea for a new feature, feel free to open an issue or submit a pull request.
+## Screenshot / Sample output
+
+<img width="1808" height="668" alt="Screenshot 2026-12-21 160810" src="https://github.com/user-attachments/assets/337809b5-2d71-44b5-898e-e89d18f666b9" />
+<img width="1807" height="732" alt="Screenshot 2026-12-21 160828" src="https://github.com/user-attachments/assets/fafa8850-0282-4234-8a79-15ddca914090" />
+<img width="1812" height="718" alt="Screenshot 2026-12-21 160854" src="https://github.com/user-attachments/assets/96741fa6-a895-4d48-bbe0-c12b0b3e409d" />
 
 ## License
-This project is open-source and available under the [MIT License](LICENSE).
+MIT – feel free to fork, improve, and share!
