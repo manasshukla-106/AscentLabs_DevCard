@@ -1,0 +1,10 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "devcard",
+      "url": "http://localhost:5502",
+      "port": 5502
+    }
+  ]
+}
